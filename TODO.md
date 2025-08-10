@@ -1,0 +1,4 @@
+- User creation? User deletion?
+  - Deletion would require diffing user lists
+- Swap tokio for smol-rs or something
+- All the TODOs in main.rs
