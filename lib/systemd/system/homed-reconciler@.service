@@ -1,0 +1,13 @@
+[Unit]
+Description=Reconfigure User %i
+After=home.mount systemd-homed.service
+Before=systemd-user-sessions.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=@out@/bin/homed-reconciler
+# expect Environment=RECONCILER_RECORD=/path/to/record.json to be set
+
+[Install]
+WantedBy=systemd-homed.service
