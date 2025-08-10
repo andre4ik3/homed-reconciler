@@ -8,10 +8,15 @@ rustPlatform.buildRustPackage {
 
   src = ./.;
 
-  cargoLock.lockFile = ./Cargo.lock;
+  cargoLock = {
+    lockFile = ./Cargo.lock;
+    outputHashes = {
+      "varlink-11.0.1" = "sha256-E2YqBsyCNNvgeoxwvhHOglNeHphs+Cnz28ODYmgskPI=";
+    };
+  };
 
   postPatch = ''
-    substituteInPlace "lib/systemd/system/homed-reconciler@.service" \
+    substituteInPlace lib/systemd/system/*.service \
       --replace-fail "@out@" "$out"
   '';
 

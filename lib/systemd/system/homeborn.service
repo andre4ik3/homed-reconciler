@@ -1,0 +1,12 @@
+[Unit]
+Description=Manage Human Users and Groups
+After=home.mount systemd-homed.service
+Before=systemd-user-sessions.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=@out@/bin/homeborn
+
+[Install]
+WantedBy=systemd-homed.service

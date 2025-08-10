@@ -1,0 +1,11 @@
+[Unit]
+Description=NixOS Declarative Users Socket
+DefaultDependencies=no
+Before=sockets.target
+
+[Socket]
+ListenStream=/run/systemd/userdb/org.nixos.SystemConfiguration
+SocketMode=0666
+
+[Install]
+WantedBy=sockets.target

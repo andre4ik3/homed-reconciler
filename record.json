@@ -1,0 +1,17 @@
+{
+  "disposition": "regular",
+  "gid": 100,
+  "homeDirectory": "/home/another",
+  "shell": "/nix/store/5rhyxvk6ics6yg4rbjfgbmakj4nzdw11-zsh-5.9/bin/zsh",
+  "storage": "classic",
+  "uid": 1002,
+  "userName": "another",
+  "privileged": {
+    "hashedPassword": [
+      "$y$j9T$ymoJz207Rmu8C5k82QxS41$h/imbGW3HQVe6OqEwqfGbR/LwUOiefj9GLmdRyoK8M/"
+    ],
+    "sshAuthorizedKeys": [
+      "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBLheNJyIN4dIBk47XP+Svb0iH+AcLAa7vvLUobkgJjw/myeiR1TdDFQpwlxDrDEk1PZXMj44p7T6PR6BZsYr82U="
+    ]
+  }
+}

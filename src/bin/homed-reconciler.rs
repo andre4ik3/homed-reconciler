@@ -15,9 +15,7 @@ use zbus::{
 };
 use zbus_systemd::home1::ManagerProxy;
 
-mod record;
-
-use record::{UserDisposition, UserRecord};
+use homed_reconciler::record::{UserDisposition, UserRecord};
 
 /// The home service string checked to ensure the user is from systemd-homed.
 const HOME_SERVICE: &str = "io.systemd.Home";

@@ -1,0 +1,14 @@
+[Unit]
+Description=NixOS Declarative Users
+Requires=users-host.socket
+After=users-host.socket
+Before=sysinit.target
+DefaultDependencies=no
+
+[Service]
+ExecStart=@out@/bin/users-host
+#Type=notify
+#WatchdogSec=3min
+
+[Install]
+Also=users-host.socket

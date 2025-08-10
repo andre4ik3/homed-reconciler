@@ -12,8 +12,16 @@ tokio = { version = "1", features = ["full"] }
 
 # JSON user record serialization
 serde = { version = "1", features = ["derive"] }
+serde_derive = "1"
 serde_json = "1"
 
 # Talking to systemd-homed
 zbus = { version = "5", default-features = false, features = ["tokio"] }
 zbus_systemd = { version = "0.25701", features = ["home1"] }
+
+# Serving varlink socket
+varlink = { git = "https://github.com/varlink/rust.git", version = "11" }
+clap = { version = "4", features = ["derive"] }
+
+[build-dependencies]
+varlink_generator = { git = "https://github.com/varlink/rust.git", version = "11" }
